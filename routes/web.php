@@ -3,9 +3,14 @@
 use Illuminate\Support\Facades\Route;
 use Livewire\Volt\Volt;
 
-Route::get('/', function () {
-    return view('welcome');
-})->name('home');
+Route::get('/Ampoyos', function() {
+     return view('Step');
+});
+
+Route::get('/homepage', function() {
+    return view('homepage');
+});
+
 
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
